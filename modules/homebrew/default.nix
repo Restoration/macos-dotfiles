@@ -31,6 +31,7 @@
       "microsoft-teams"
       "slack"
       "typeless"
+      "vercel" # Vercel CLI (nixpkgs未収録)
       "visual-studio-code"
       "zoom"
     ];

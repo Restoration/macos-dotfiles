@@ -22,6 +22,7 @@
 
   programs.git = {
     enable = true;
+    lfs.enable = true; # git-lfs本体とfilter設定を入れる(ゲームの音源・画像管理用)
   };
 
   home.packages = with pkgs; [
@@ -49,6 +50,7 @@
     glow
     jq
     yq
+    postgresql # psql, pg_dump
 
     # メディア・ライブラリ系
     ffmpeg
