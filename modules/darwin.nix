@@ -35,6 +35,7 @@
         "/Applications/Claude.app"
         "/Applications/Codex.app"
         "/Applications/cmux.app"
+        "/Applications/Typeless.app"
         "/Applications/Visual Studio Code.app"
         "/Applications/Docker.app"
         "/Applications/Slack.app"

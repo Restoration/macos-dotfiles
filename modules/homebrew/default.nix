@@ -30,6 +30,7 @@
       "google-chrome"
       "microsoft-teams"
       "slack"
+      "typeless"
       "visual-studio-code"
       "zoom"
     ];
